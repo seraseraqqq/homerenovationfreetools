@@ -276,6 +276,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "topsoil-calculator",
+    "name": "Topsoil Calculator",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Topsoil for lawn leveling, topdressing or new turf in cubic yards, tons and bags",
+    "desc_pl": "Kalkulator ziemi ogrodowej – ilość w jardach sześciennych, tonach i workach",
+    "url_en": "https://bulkcalc.org/calculators/topsoil/",
+    "maintainer_tool": false
+  },
+  {
     "id": "brick-calculator",
     "name": "Brick Calculator",
     "category": "calculators",

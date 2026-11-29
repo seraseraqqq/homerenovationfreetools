@@ -218,6 +218,13 @@
           "desc_en": "Grass seed for a lawn area"
         },
         {
+          "id": "topsoil-calculator",
+          "name": "Topsoil Calculator",
+          "en": "https://bulkcalc.org/calculators/topsoil/",
+          "desc_pl": "Kalkulator ziemi ogrodowej – ilość w jardach sześciennych, tonach i workach",
+          "desc_en": "Topsoil for lawn leveling, topdressing or new turf in cubic yards, tons and bags"
+        },
+        {
           "id": "brick-calculator",
           "name": "Brick Calculator",
           "en": "https://www.omnicalculator.com/construction/brick",

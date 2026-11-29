@@ -35,6 +35,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Carpet Calculator | https://www.inchcalculator.com/carpet-calculator/ | - | Carpet quantity and cost
 - Mulch Calculator | https://www.omnicalculator.com/biology/mulch | - | Mulch volume for garden beds
 - Grass Seed Calculator | https://www.omnicalculator.com/biology/grass-seed | - | Grass seed for a lawn area
+- Topsoil Calculator | https://bulkcalc.org/calculators/topsoil/ | - | Topsoil for lawn leveling, topdressing or new turf in cubic yards, tons and bags
 - Brick Calculator | https://www.omnicalculator.com/construction/brick | - | Bricks for walls and fences
 - Gravel Calculator | https://www.omnicalculator.com/construction/gravel | - | Gravel volume and weight for driveways and paths
 - Lumber Calculator | https://www.omnicalculator.com/construction/lumber | - | Lumber quantity and cost
